@@ -1,0 +1,24 @@
+st - my build of the suckless terminal
+======================================
+st 0.9.3, Iosevka 18, purple palette.
+
+
+Installation
+------------
+    make
+    doas make install
+
+
+Running
+-------
+    Shift+Up/Down, mouse wheel   scroll
+    Alt+Up/Down                  scroll 10 lines
+    Shift+PgUp/PgDn              scroll one page
+    Alt+Shift+Up/Down            font bigger/smaller
+    Shift+Enter                  send Esc+Enter
+
+
+Configuration
+-------------
+Edit config.h and rebuild. Patches: scrollback, scrollback-mouse,
+scrollback-mouse-altscreen, clipboard, alpha.
